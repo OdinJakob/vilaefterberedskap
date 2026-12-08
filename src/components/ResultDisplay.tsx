@@ -121,7 +121,7 @@ export default function ResultDisplay({ result, workDayStart, workDayEnd, nextDa
                   </p>
                 )}
                 <p className="text-sm text-muted-foreground mt-3 leading-relaxed">
-                  Om du har behov av längre vila för att återhämta dig kan ytterligare vila tas ut som veckoberedskap utan lön eller som kompensationstid från din komp bank.
+                  Om du har behov av längre vila för att återhämta dig kan ytterligare vila tas ut som veckoberedskap utan lön, veckoberedskap med lön eller som kompensationstid från din komp bank.
                 </p>
                 <p className="text-sm text-muted-foreground mt-3 leading-relaxed">
                   Vilan tas ut i samråd med chef, beredskapsledare eller samordnare.
